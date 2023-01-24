@@ -1,0 +1,1 @@
+Welcome to the dnd-bot-go wiki!
