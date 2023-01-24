@@ -1,0 +1,3 @@
+Welcome to the dnd-bot-go wiki!
+
+<a rel="me" href="https://mastodon.social/@JustBrogrammer">JustBrogrammer on Mastodon</a>
